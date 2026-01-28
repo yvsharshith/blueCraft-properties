@@ -1,0 +1,9 @@
+/* Styles handled by Bootstrap in AboutPage.jsx */
+.hover-lift:hover {
+    transform: translateY(-5px);
+}
+
+.hover-shadow:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}

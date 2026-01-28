@@ -1,0 +1,92 @@
+/* Main Section */
+.testimonials-section {
+    background-color: #ffffff;
+}
+
+.section-title {
+    color: #4a4a4a;
+    /* Dark grey header like screenshot */
+    font-size: 1.75rem;
+}
+
+/* Scrollbar Hiding */
+.scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hidden {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Card Styling */
+.testimonial-card {
+    border: 1px solid #eee;
+    transition: box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Avatar & Badge */
+.avatar-wrapper {
+    width: 60px;
+    height: 60px;
+}
+
+.user-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    /* Slight white border */
+}
+
+.rating-badge {
+    background-color: #333 !important;
+    /* Dark background */
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border: 2px solid #fff;
+    bottom: -8px !important;
+    min-width: 45px;
+}
+
+.rating-badge span {
+    line-height: 1;
+}
+
+.text-warning {
+    color: #ffd700 !important;
+    /* Gold star */
+}
+
+/* Typography */
+.user-name {
+    font-size: 1rem;
+    color: #333;
+}
+
+.user-role {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.text-content {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* See More Link */
+.see-more-link {
+    color: #009587 !important;
+    /* Teal/Greenish color from screenshot implies NoBroker branding, but user asked for Blue theme earlier. Keeping standard primary blue or teal? Screenshot looks teal. I'll use the 'primary' bootstrap class which we mapped to blue earlier, or I can use a teal to be exact to screenshot. User said 'apply same design'. I'll stick to a teal-ish shade for 'See More' if I want to match, but blue is safer for consistency. Let's use a nice Teal to match the screenshot vibe */
+    color: #5bbad5 !important;
+    font-weight: 500;
+}
+
+.see-more-link:hover {
+    text-decoration: underline !important;
+}

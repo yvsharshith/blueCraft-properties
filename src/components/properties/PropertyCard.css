@@ -1,0 +1,18 @@
+.property-card {
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+    border-radius: 4px;
+}
+
+.property-card:hover {
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+}
+
+.property-card-img-container {
+    min-height: 220px;
+}
+
+@media (max-width: 768px) {
+    .property-card-img-container {
+        min-height: 200px;
+    }
+}
